@@ -1050,7 +1050,7 @@
                                                                     @endif
                                                                     <option value="{{ $review->id }}"
                                                                         {{ $review->id == $course->review_id ? 'selected' : '' }}>
-                                                                        {{ !empty($review->course()) ? $review->course()->title : '' }}
+                                                                        {{ $review->course->title ?? '' }}
                                                                         {{ \Illuminate\Support\Str::limit($review->comment, 15) }}
                                                                     </option>
                                                                 @endforeach

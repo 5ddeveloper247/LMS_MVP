@@ -232,7 +232,7 @@
                                                     @endif
                                                     <option value="{{ $review->id }}"
                                                         {{ old('review') ? 'selected' : '' }}>
-                                                        {{ !empty($review->course()) ? $review->course()->title : '' }} {{ \Illuminate\Support\Str::limit($review->comment,15) }} </option>
+                                                        {{ $review->course->title ?? '' }} {{ \Illuminate\Support\Str::limit($review->comment,15) }} </option>
                                                 @endforeach
                                             </select>
                                         </div>
